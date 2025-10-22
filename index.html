@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Абылай хан туралы бет</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      background-image: url('https://pic.rutubelist.ru/video/7c/66/7c6649cbd82355580dc9b65722e2df17.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.6); /* мәтін анық көріну үшін қою қабат */
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      background-color: rgba(0, 0, 0, 0.5);
+      border-radius: 15px;
+      padding: 30px;
+      max-width: 900px;
+    }
+
+    .container img {
+      width: 280px;
+      border: 3px solid white;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.7);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    /* сурет үстіне апарғанда сәл үлкейіп жарқырайды */
+    .container img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255, 215, 0, 0.8);
+    }
+
+    .text {
+      flex: 1;
+      text-align: left;
+    }
+
+    .text h1 {
+      color: #ffdf00;
+      margin-top: 0;
+    }
+
+    .text p {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .text a {
+      color: #00ffff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .text a:hover {
+      text-decoration: underline;
+    }
+
+    ul {
+      list-style-type: square;
+    }
+
+    hr {
+      border: 1px solid white;
+      width: 80%;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <div class="container">
+      <!-- 🟡 Сурет енді сілтеме ретінде -->
+      <a href="https://kk.wikipedia.org/wiki/Абылай_хан" target="_blank">
+        <img src="https://jas.kz/eski/wp-content/uploads/2015/10/f2c1334ef303ca72013920ab12175da8.jpg" 
+             alt="Абылай ханның суреті">
+      </a>
+
+      <div class="text">
+        <h1>Сәлем! Бұл — Абылай хан</h1>
+        <p>Абылай хан — XVIII ғасырдағы қазақ ханы, ел бірлігін сақтап, тәуелсіздікті қорғаған ұлы тұлға.</p>
+
+        <a href="https://kk.wikipedia.org/wiki/Абылай_хан" target="_blank">
+          ➤ Абылай хан туралы көбірек білу
+        </a>
+
+        <ul>
+          <li>Абылай хан — қазақ халқының ұлы ханы.</li>
+          <li>Ол үш жүздің басын біріктіріп, елді қорғаған.</li>
+          <li>Көреген саясаткер және батыр қолбасшы болған.</li>
+        </ul>
+
+        <hr>
+        <p>Автор: <strong>YERKEBULAN TUGELBAYEV</strong></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
